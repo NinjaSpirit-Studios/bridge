@@ -1,0 +1,16 @@
+{
+  "name": "roblox-discord-bridge",
+  "version": "1.0.0",
+  "description": "Two-way Roblox ↔ Discord chat bridge",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "discord.js": "^14.16.3",
+    "express": "^4.19.2",
+    "node-fetch": "^3.3.2"
+  }
+}
